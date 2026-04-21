@@ -1,0 +1,15 @@
+services:
+  ipl-predictor:
+    build: .
+    container_name: ipl-2026-predictor
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data:/app/data
+      - ./models:/app/models
+      - ./outputs:/app/outputs
+    command: >
+      sh -c "python src/data/prepare_real_ipl_data.py &&
+             python src/train_model.py &&
+             python src/predict_ipl_2026.py --simulations 5000 &&
+             python -m streamlit run src/ui/app.py --server.address 0.0.0.0 --server.port 8501 --server.headless true"

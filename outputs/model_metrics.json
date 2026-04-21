@@ -1,0 +1,81 @@
+{
+  "accuracy": 0.44285714285714284,
+  "roc_auc": 0.40540540540540543,
+  "log_loss": 0.7182812610028245,
+  "n_samples": 1146,
+  "n_features": 23,
+  "class_balance_team_a_win": 0.5069808027923212,
+  "split": {
+    "strategy": "season_holdout",
+    "train_rows": 1005,
+    "val_rows": 71,
+    "test_rows": 70,
+    "train_seasons": [
+      2007,
+      2009,
+      2011,
+      2012,
+      2013,
+      2014,
+      2015,
+      2016,
+      2017,
+      2018,
+      2019,
+      2020,
+      2021,
+      2022,
+      2023
+    ],
+    "val_seasons": [
+      2024
+    ],
+    "test_seasons": [
+      2025
+    ]
+  },
+  "selected_methods": [
+    "extra_trees",
+    "random_forest",
+    "gradient_boosting"
+  ],
+  "selected_weights": [
+    1.0,
+    0.0,
+    0.0
+  ],
+  "best_single_model": "extra_trees",
+  "tuned_params": {
+    "random_forest": {
+      "n_estimators": 500,
+      "max_depth": 10,
+      "min_samples_leaf": 2,
+      "min_samples_split": 5
+    },
+    "extra_trees": {
+      "n_estimators": 700,
+      "max_depth": 10,
+      "min_samples_leaf": 2,
+      "min_samples_split": 5
+    },
+    "hist_gradient_boosting": {
+      "learning_rate": 0.03,
+      "max_depth": 5,
+      "max_iter": 400,
+      "min_samples_leaf": 15,
+      "l2_regularization": 0.05
+    },
+    "gradient_boosting": {
+      "n_estimators": 250,
+      "learning_rate": 0.03,
+      "max_depth": 3,
+      "subsample": 0.9
+    },
+    "logistic_regression": {
+      "C": 0.1
+    },
+    "gaussian_nb": {
+      "var_smoothing": 1e-07
+    }
+  }
+}

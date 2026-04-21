@@ -1,0 +1,65 @@
+{
+  "random_forest": {
+    "cv_log_loss": 0.710940513608198,
+    "val_accuracy": 0.5070422535211268,
+    "val_roc_auc": 0.4896825396825397,
+    "val_log_loss": 0.7135820331469483,
+    "test_accuracy": 0.45714285714285713,
+    "test_roc_auc": 0.4283374283374283,
+    "test_log_loss": 0.7238498525335191
+  },
+  "extra_trees": {
+    "cv_log_loss": 0.7027357344067916,
+    "val_accuracy": 0.4507042253521127,
+    "val_roc_auc": 0.49444444444444446,
+    "val_log_loss": 0.7067412779698278,
+    "test_accuracy": 0.44285714285714284,
+    "test_roc_auc": 0.40540540540540543,
+    "test_log_loss": 0.7182812610028245
+  },
+  "hist_gradient_boosting": {
+    "cv_log_loss": 0.9005510842800803,
+    "val_accuracy": 0.43661971830985913,
+    "val_roc_auc": 0.49603174603174605,
+    "val_log_loss": 0.7845998971773688,
+    "test_accuracy": 0.5,
+    "test_roc_auc": 0.4963144963144963,
+    "test_log_loss": 0.8391183016992102
+  },
+  "gradient_boosting": {
+    "cv_log_loss": 0.7900689229526053,
+    "val_accuracy": 0.4788732394366197,
+    "val_roc_auc": 0.49603174603174605,
+    "val_log_loss": 0.7322401194984232,
+    "test_accuracy": 0.5,
+    "test_roc_auc": 0.5503685503685503,
+    "test_log_loss": 0.7016401179282175
+  },
+  "logistic_regression": {
+    "cv_log_loss": 0.7028926884879438,
+    "val_accuracy": 0.4647887323943662,
+    "val_roc_auc": 0.4404761904761905,
+    "val_log_loss": 0.7350269791699511,
+    "test_accuracy": 0.5,
+    "test_roc_auc": 0.5274365274365275,
+    "test_log_loss": 0.6976775530182405
+  },
+  "gaussian_nb": {
+    "cv_log_loss": 0.8672618299956154,
+    "val_accuracy": 0.4507042253521127,
+    "val_roc_auc": 0.4492063492063492,
+    "val_log_loss": 0.8914773317232896,
+    "test_accuracy": 0.4857142857142857,
+    "test_roc_auc": 0.4602784602784603,
+    "test_log_loss": 0.8120287119614004
+  },
+  "weighted_ensemble": {
+    "cv_log_loss": 0.7345817236558649,
+    "val_accuracy": 0.4507042253521127,
+    "val_roc_auc": 0.49444444444444446,
+    "val_log_loss": 0.7067412779698277,
+    "test_accuracy": 0.44285714285714284,
+    "test_roc_auc": 0.40540540540540543,
+    "test_log_loss": 0.7182812610028245
+  }
+}

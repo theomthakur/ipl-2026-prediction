@@ -1,0 +1,167 @@
+team_a,team_b,a_win_rate,games
+Kolkata Knight Riders,Royal Challengers Bengaluru,0.5714285714285714,35
+Royal Challengers Bengaluru,Kolkata Knight Riders,0.4285714285714286,35
+Chennai Super Kings,Punjab Kings,0.5161290322580645,31
+Punjab Kings,Chennai Super Kings,0.4838709677419355,31
+Delhi Capitals,Rajasthan Royals,0.4827586206896552,29
+Rajasthan Royals,Delhi Capitals,0.5172413793103448,29
+Mumbai Indians,Royal Challengers Bengaluru,0.5757575757575758,33
+Royal Challengers Bengaluru,Mumbai Indians,0.4242424242424242,33
+Deccan Chargers,Kolkata Knight Riders,0.2222222222222222,9
+Kolkata Knight Riders,Deccan Chargers,0.7777777777777778,9
+Punjab Kings,Rajasthan Royals,0.41379310344827586,29
+Rajasthan Royals,Punjab Kings,0.5862068965517242,29
+Deccan Chargers,Delhi Capitals,0.36363636363636365,11
+Delhi Capitals,Deccan Chargers,0.6363636363636364,11
+Chennai Super Kings,Mumbai Indians,0.46153846153846156,39
+Mumbai Indians,Chennai Super Kings,0.5384615384615384,39
+Deccan Chargers,Rajasthan Royals,0.2222222222222222,9
+Rajasthan Royals,Deccan Chargers,0.7777777777777778,9
+Mumbai Indians,Punjab Kings,0.5151515151515151,33
+Punjab Kings,Mumbai Indians,0.48484848484848486,33
+Rajasthan Royals,Royal Challengers Bengaluru,0.45161290322580644,31
+Royal Challengers Bengaluru,Rajasthan Royals,0.5483870967741935,31
+Chennai Super Kings,Kolkata Knight Riders,0.6451612903225806,31
+Kolkata Knight Riders,Chennai Super Kings,0.3548387096774194,31
+Deccan Chargers,Mumbai Indians,0.4,10
+Mumbai Indians,Deccan Chargers,0.6,10
+Delhi Capitals,Punjab Kings,0.48484848484848486,33
+Punjab Kings,Delhi Capitals,0.5151515151515151,33
+Chennai Super Kings,Royal Challengers Bengaluru,0.6176470588235294,34
+Royal Challengers Bengaluru,Chennai Super Kings,0.38235294117647056,34
+Kolkata Knight Riders,Mumbai Indians,0.3142857142857143,35
+Mumbai Indians,Kolkata Knight Riders,0.6857142857142857,35
+Delhi Capitals,Royal Challengers Bengaluru,0.3870967741935484,31
+Royal Challengers Bengaluru,Delhi Capitals,0.6129032258064516,31
+Deccan Chargers,Punjab Kings,0.3,10
+Punjab Kings,Deccan Chargers,0.7,10
+Kolkata Knight Riders,Rajasthan Royals,0.5714285714285714,28
+Rajasthan Royals,Kolkata Knight Riders,0.4285714285714286,28
+Chennai Super Kings,Delhi Capitals,0.6129032258064516,31
+Delhi Capitals,Chennai Super Kings,0.3870967741935484,31
+Kolkata Knight Riders,Punjab Kings,0.6176470588235294,34
+Punjab Kings,Kolkata Knight Riders,0.38235294117647056,34
+Deccan Chargers,Royal Challengers Bengaluru,0.5454545454545454,11
+Royal Challengers Bengaluru,Deccan Chargers,0.4545454545454546,11
+Delhi Capitals,Mumbai Indians,0.43243243243243246,37
+Mumbai Indians,Delhi Capitals,0.5675675675675675,37
+Chennai Super Kings,Rajasthan Royals,0.5161290322580645,31
+Rajasthan Royals,Chennai Super Kings,0.4838709677419355,31
+Punjab Kings,Royal Challengers Bengaluru,0.4864864864864865,37
+Royal Challengers Bengaluru,Punjab Kings,0.5135135135135135,37
+Chennai Super Kings,Deccan Chargers,0.6,10
+Deccan Chargers,Chennai Super Kings,0.4,10
+Mumbai Indians,Rajasthan Royals,0.5333333333333333,30
+Rajasthan Royals,Mumbai Indians,0.4666666666666667,30
+Delhi Capitals,Kolkata Knight Riders,0.42424242424242425,33
+Kolkata Knight Riders,Delhi Capitals,0.5757575757575757,33
+Kochi Tuskers Kerala,Royal Challengers Bengaluru,0.0,2
+Royal Challengers Bengaluru,Kochi Tuskers Kerala,1.0,2
+Pune Warriors,Punjab Kings,0.5,6
+Punjab Kings,Pune Warriors,0.5,6
+Kochi Tuskers Kerala,Pune Warriors,0.0,1
+Pune Warriors,Kochi Tuskers Kerala,1.0,1
+Kochi Tuskers Kerala,Mumbai Indians,1.0,1
+Mumbai Indians,Kochi Tuskers Kerala,0.0,1
+Delhi Capitals,Pune Warriors,0.6,5
+Pune Warriors,Delhi Capitals,0.4,5
+Chennai Super Kings,Kochi Tuskers Kerala,0.5,2
+Kochi Tuskers Kerala,Chennai Super Kings,0.5,2
+Mumbai Indians,Pune Warriors,0.8333333333333334,6
+Pune Warriors,Mumbai Indians,0.16666666666666663,6
+Kochi Tuskers Kerala,Kolkata Knight Riders,1.0,2
+Kolkata Knight Riders,Kochi Tuskers Kerala,0.0,2
+Kochi Tuskers Kerala,Rajasthan Royals,0.5,2
+Rajasthan Royals,Kochi Tuskers Kerala,0.5,2
+Chennai Super Kings,Pune Warriors,0.6666666666666666,6
+Pune Warriors,Chennai Super Kings,0.33333333333333337,6
+Deccan Chargers,Kochi Tuskers Kerala,1.0,1
+Kochi Tuskers Kerala,Deccan Chargers,0.0,1
+Pune Warriors,Royal Challengers Bengaluru,0.0,5
+Royal Challengers Bengaluru,Pune Warriors,1.0,5
+Delhi Capitals,Kochi Tuskers Kerala,0.5,2
+Kochi Tuskers Kerala,Delhi Capitals,0.5,2
+Pune Warriors,Rajasthan Royals,0.2,5
+Rajasthan Royals,Pune Warriors,0.8,5
+Deccan Chargers,Pune Warriors,0.75,4
+Pune Warriors,Deccan Chargers,0.25,4
+Kochi Tuskers Kerala,Punjab Kings,0.0,1
+Punjab Kings,Kochi Tuskers Kerala,1.0,1
+Kolkata Knight Riders,Pune Warriors,0.8,5
+Pune Warriors,Kolkata Knight Riders,0.19999999999999996,5
+Pune Warriors,Sunrisers Hyderabad,0.0,2
+Sunrisers Hyderabad,Pune Warriors,1.0,2
+Royal Challengers Bengaluru,Sunrisers Hyderabad,0.4583333333333333,24
+Sunrisers Hyderabad,Royal Challengers Bengaluru,0.5416666666666667,24
+Delhi Capitals,Sunrisers Hyderabad,0.4583333333333333,24
+Sunrisers Hyderabad,Delhi Capitals,0.5416666666666667,24
+Kolkata Knight Riders,Sunrisers Hyderabad,0.6551724137931034,29
+Sunrisers Hyderabad,Kolkata Knight Riders,0.3448275862068966,29
+Punjab Kings,Sunrisers Hyderabad,0.2916666666666667,24
+Sunrisers Hyderabad,Punjab Kings,0.7083333333333333,24
+Chennai Super Kings,Sunrisers Hyderabad,0.6818181818181818,22
+Sunrisers Hyderabad,Chennai Super Kings,0.31818181818181823,22
+Rajasthan Royals,Sunrisers Hyderabad,0.42857142857142855,21
+Sunrisers Hyderabad,Rajasthan Royals,0.5714285714285714,21
+Mumbai Indians,Sunrisers Hyderabad,0.5833333333333334,24
+Sunrisers Hyderabad,Mumbai Indians,0.41666666666666663,24
+Mumbai Indians,Rising Pune Supergiants,0.3333333333333333,6
+Rising Pune Supergiants,Mumbai Indians,0.6666666666666667,6
+Gujarat Lions,Punjab Kings,0.5,4
+Punjab Kings,Gujarat Lions,0.5,4
+Gujarat Lions,Rising Pune Supergiants,0.75,4
+Rising Pune Supergiants,Gujarat Lions,0.25,4
+Gujarat Lions,Mumbai Indians,0.6666666666666666,3
+Mumbai Indians,Gujarat Lions,0.33333333333333337,3
+Punjab Kings,Rising Pune Supergiants,0.5,4
+Rising Pune Supergiants,Punjab Kings,0.5,4
+Gujarat Lions,Sunrisers Hyderabad,0.0,5
+Sunrisers Hyderabad,Gujarat Lions,1.0,5
+Rising Pune Supergiants,Royal Challengers Bengaluru,0.5,4
+Royal Challengers Bengaluru,Rising Pune Supergiants,0.5,4
+Gujarat Lions,Royal Challengers Bengaluru,0.4,5
+Royal Challengers Bengaluru,Gujarat Lions,0.6,5
+Kolkata Knight Riders,Rising Pune Supergiants,0.75,4
+Rising Pune Supergiants,Kolkata Knight Riders,0.25,4
+Rising Pune Supergiants,Sunrisers Hyderabad,0.75,4
+Sunrisers Hyderabad,Rising Pune Supergiants,0.25,4
+Delhi Capitals,Gujarat Lions,0.75,4
+Gujarat Lions,Delhi Capitals,0.25,4
+Delhi Capitals,Rising Pune Supergiants,0.5,4
+Rising Pune Supergiants,Delhi Capitals,0.5,4
+Gujarat Lions,Kolkata Knight Riders,0.75,4
+Kolkata Knight Riders,Gujarat Lions,0.25,4
+Gujarat Titans,Lucknow Super Giants,0.5714285714285714,7
+Lucknow Super Giants,Gujarat Titans,0.4285714285714286,7
+Chennai Super Kings,Lucknow Super Giants,0.4,5
+Lucknow Super Giants,Chennai Super Kings,0.6,5
+Delhi Capitals,Gujarat Titans,0.42857142857142855,7
+Gujarat Titans,Delhi Capitals,0.5714285714285714,7
+Lucknow Super Giants,Sunrisers Hyderabad,0.6666666666666666,6
+Sunrisers Hyderabad,Lucknow Super Giants,0.33333333333333337,6
+Delhi Capitals,Lucknow Super Giants,0.5714285714285714,7
+Lucknow Super Giants,Delhi Capitals,0.4285714285714286,7
+Gujarat Titans,Punjab Kings,0.5,6
+Punjab Kings,Gujarat Titans,0.5,6
+Lucknow Super Giants,Rajasthan Royals,0.3333333333333333,6
+Rajasthan Royals,Lucknow Super Giants,0.6666666666666667,6
+Gujarat Titans,Sunrisers Hyderabad,0.8333333333333334,6
+Sunrisers Hyderabad,Gujarat Titans,0.16666666666666663,6
+Gujarat Titans,Rajasthan Royals,0.75,8
+Rajasthan Royals,Gujarat Titans,0.25,8
+Lucknow Super Giants,Mumbai Indians,0.75,8
+Mumbai Indians,Lucknow Super Giants,0.25,8
+Chennai Super Kings,Gujarat Titans,0.5,8
+Gujarat Titans,Chennai Super Kings,0.5,8
+Lucknow Super Giants,Royal Challengers Bengaluru,0.3333333333333333,6
+Royal Challengers Bengaluru,Lucknow Super Giants,0.6666666666666667,6
+Gujarat Titans,Kolkata Knight Riders,0.75,4
+Kolkata Knight Riders,Gujarat Titans,0.25,4
+Lucknow Super Giants,Punjab Kings,0.5,6
+Punjab Kings,Lucknow Super Giants,0.5,6
+Gujarat Titans,Royal Challengers Bengaluru,0.5,6
+Royal Challengers Bengaluru,Gujarat Titans,0.5,6
+Gujarat Titans,Mumbai Indians,0.625,8
+Mumbai Indians,Gujarat Titans,0.375,8
+Kolkata Knight Riders,Lucknow Super Giants,0.3333333333333333,6
+Lucknow Super Giants,Kolkata Knight Riders,0.6666666666666667,6
